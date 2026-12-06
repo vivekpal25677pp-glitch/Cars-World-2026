@@ -1,0 +1,157 @@
+
+<!doctype html>
+<html>
+<head>
+    <title>Rolls-Royce Cars</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="w3.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            min-height: 100%;
+            background-color: black;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: black;
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            width: 100%;
+            padding: 20px 15px;
+        }
+
+        #h1 {
+            font-size: 38px;
+            color: white;
+            text-align: center;
+            margin: 15px 0 25px;
+        }
+
+        /* Car Card */
+        .car-list {
+            width: 90%;
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgb(105, 109, 84);
+        }
+
+        .car-list h2 {
+            color: white;
+            font-size: 30px;
+            text-align: center;
+            margin: 0 0 20px;
+        }
+
+        .car-list a {
+            text-decoration: none;
+        }
+
+        .car-list img {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* Footer */
+        .footer {
+            width: 100%;
+            margin-top: auto;
+            padding: 20px 10px;
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+
+        /* Mobile View */
+        @media screen and (max-width: 600px) {
+
+            .main-content {
+                padding: 15px 8px 25px;
+            }
+
+            #h1 {
+                font-size: 28px;
+                margin: 15px 0 22px;
+            }
+
+            .car-list {
+                width: 100%;
+                max-width: none;
+                padding: 12px;
+                margin: 0 auto;
+            }
+
+            .car-list h2 {
+                font-size: 23px;
+                margin-bottom: 15px;
+            }
+
+            .car-list img {
+                width: 100%;
+                height: auto;
+            }
+
+            .footer {
+                padding: 18px 5px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="w3-bar w3-black navbar">
+        <a href="index1.html" class="w3-bar-item w3-button">Home</a>
+        <a href="about1.html" class="w3-bar-item w3-button">About</a>
+        <a href="cars.html" class="w3-bar-item w3-button">Cars</a>
+        <a href="brands.html" class="w3-bar-item w3-button">Brands</a>
+        <a href="services.html" class="w3-bar-item w3-button">Services</a>
+        <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+        <a href="contact.html" class="w3-bar-item w3-button">Contact</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <h1 id="h1">Rolls-Royce Cars</h1>
+
+        <div class="car-list">
+
+            <a href="Rolls-Royce Phantom.html">
+
+                <h2>Rolls-Royce Phantom</h2>
+
+                <img src="Rolls-Royce Phantom.avif"
+                     alt="Rolls-Royce Phantom">
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        © Cars World 2026 | All Rights Reserved
+    </div>
+
+</body>
+</html>
