@@ -1,0 +1,283 @@
+
+<!doctype html>
+<html>
+<head>
+    <title>Hyundai Ioniq 5 - Cars World 2026</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="w3.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            background-color: rgb(7, 1, 1);
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(7, 1, 1);
+            color: white;
+        }
+
+        /* Navigation */
+        .navbar {
+            width: 100%;
+        }
+
+        /* Heading */
+        #h1 {
+            font-size: 50px;
+            color: rgba(241, 241, 241, 0.938);
+            margin: 10px 0;
+        }
+
+        .heading {
+            padding: 25px 10px;
+        }
+
+        /* Car Image */
+        .image-container {
+            width: 100%;
+            text-align: center;
+            padding: 10px 15px 25px;
+        }
+
+        .car-image {
+            width: 60%;
+            max-width: 850px;
+            height: auto;
+            display: block;
+            margin: auto;
+        }
+
+        /* Information Cards */
+        .card-container {
+            width: 95%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            padding: 10px 0 30px;
+        }
+
+        .info-card {
+            width: 100%;
+            margin: 0;
+            padding: 25px;
+            background-color: black;
+            border-radius: 8px;
+            min-width: 0;
+        }
+
+        .info-card h2 {
+            font-size: 23px;
+            margin-top: 0;
+        }
+
+        .info-card ul {
+            padding-left: 25px;
+            margin-bottom: 0;
+        }
+
+        .info-card li {
+            font-size: 16px;
+            line-height: 1.7;
+            overflow-wrap: break-word;
+        }
+
+        /* Footer */
+        .footer {
+            width: 100%;
+            background-color: black;
+            text-align: center;
+            padding: 16px 10px;
+            margin-top: 10px;
+        }
+
+        /* Tablet View */
+        @media screen and (max-width: 900px) {
+            .card-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 18px;
+            }
+
+            .car-image {
+                width: 80%;
+            }
+        }
+
+        /* Mobile View */
+        @media screen and (max-width: 600px) {
+
+            .navbar .w3-bar-item {
+                width: 25%;
+                text-align: center;
+                padding: 12px 3px;
+                font-size: 13px;
+            }
+
+            .heading {
+                padding: 18px 8px;
+            }
+
+            #h1 {
+                font-size: 28px;
+            }
+
+            .image-container {
+                padding: 5px 10px 20px;
+            }
+
+            .car-image {
+                width: 100%;
+                height: auto;
+            }
+
+            .card-container {
+                width: 94%;
+                grid-template-columns: 1fr;
+                gap: 15px;
+                padding: 5px 0 20px;
+            }
+
+            .info-card {
+                padding: 18px;
+            }
+
+            .info-card h2 {
+                font-size: 21px;
+            }
+
+            .info-card li {
+                font-size: 15px;
+            }
+
+            .footer {
+                font-size: 13px;
+                padding: 15px 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="w3-bar w3-black navbar">
+        <a href="index1.html" class="w3-bar-item w3-button">Home</a>
+        <a href="about1.html" class="w3-bar-item w3-button">About</a>
+        <a href="cars.html" class="w3-bar-item w3-button">Cars</a>
+        <a href="brands.html" class="w3-bar-item w3-button">Brands</a>
+        <a href="services.html" class="w3-bar-item w3-button">Services</a>
+        <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+        <a href="contact.html" class="w3-bar-item w3-button">Contact</a>
+    </div>
+
+    <!-- Car Heading -->
+    <div class="w3-container w3-center heading">
+        <h1 id="h1"><i><u>Hyundai Ioniq 5</u></i></h1>
+    </div>
+
+    <!-- Car Image -->
+    <div class="image-container">
+        <img src="Hyundai loniq 5.avif"
+             alt="Hyundai Ioniq 5"
+             class="car-image">
+    </div>
+
+    <!-- Information Cards -->
+    <div class="card-container">
+
+        <div class="w3-card info-card">
+            <h2>Basic Information</h2>
+            <ul>
+                <li>Made by Hyundai</li>
+                <li>Electric Mid-size SUV</li>
+                <li>Fully electric vehicle (EV)</li>
+                <li>Modern futuristic design</li>
+            </ul>
+        </div>
+
+        <div class="w3-card info-card">
+            <h2>Battery & Range</h2>
+            <ul>
+                <li>Battery: 72.6 kWh (older India version)</li>
+                <li>Claimed range: Up to 631 km (ARAI)</li>
+                <li>Fast charging support</li>
+                <li>Electric powertrain</li>
+            </ul>
+        </div>
+
+        <div class="w3-card info-card">
+            <h2>Performance</h2>
+            <ul>
+                <li>Power: 217 PS (India version)</li>
+                <li>Rear-wheel drive</li>
+                <li>Instant electric torque</li>
+                <li>Smooth and silent driving</li>
+            </ul>
+        </div>
+
+        <div class="w3-card info-card">
+            <h2>Features</h2>
+            <ul>
+                <li>Dual 12.3-inch displays</li>
+                <li>Wireless phone charging</li>
+                <li>Connected car technology</li>
+                <li>Panoramic sunroof</li>
+            </ul>
+        </div>
+
+        <div class="w3-card info-card">
+            <h2>Safety</h2>
+            <ul>
+                <li>Multiple airbags</li>
+                <li>ABS with EBD</li>
+                <li>Electronic Stability Control</li>
+                <li>Advanced Driver Assistance Systems</li>
+            </ul>
+        </div>
+
+        <div class="w3-card info-card">
+            <h2>Design</h2>
+            <ul>
+                <li>Pixel-inspired LED lights</li>
+                <li>Parametric pixel design</li>
+                <li>Modern alloy wheels</li>
+                <li>Futuristic exterior styling</li>
+            </ul>
+        </div>
+
+        <div class="w3-card info-card">
+            <h2>Comfort & Practicality</h2>
+            <ul>
+                <li>5-seater electric SUV</li>
+                <li>Spacious cabin</li>
+                <li>Flat floor design</li>
+                <li>Comfortable for long journeys</li>
+            </ul>
+        </div>
+
+        <div class="w3-card info-card">
+            <h2>Price (Approx)</h2>
+            <ul>
+                <li>Launch price in India: Around ₹44.95 lakh onwards</li>
+                <li>Price depends on variant and model year</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="w3-container w3-black w3-center footer">
+        <p>© Cars World 2026 | All Rights Reserved</p>
+    </div>
+
+</body>
+</html>
